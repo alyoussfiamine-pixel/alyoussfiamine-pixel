@@ -1,19 +1,17 @@
 # Bonjour, moi c’est Amine 👋
 
-Je crée des outils web pour réviser, pratiquer les commandes système et retrouver des ressources utiles au Maroc.
+Je crée des outils pour réviser les réseaux et les systèmes, pratiquer les commandes et trouver des ressources utiles au Maroc.
 
-### À essayer en premier
+## Infra Lab
 
-**[Ouvrir les terminaux d’Infra Lab →](https://alyoussfiamine-pixel.github.io/infra-lab/terminaux/)**
+| Projet | À faire dans le navigateur | Accès |
+| --- | --- | --- |
+| **Infra Lab · EFM** | Consulter les sujets d’examen et les fiches de révision des modules M103 et M104. | [Voir les EFM →](https://alyoussfiamine-pixel.github.io/infra-lab/) |
+| **Infra Lab · Terminaux** | Tester des commandes dans Linux ou dans les simulations CMD et PowerShell. | [Ouvrir un terminal →](https://alyoussfiamine-pixel.github.io/infra-lab/terminaux/) |
 
-Choisis Linux, CMD ou PowerShell. Crée un dossier avec `mkdir test`, puis affiche son contenu avec `ls`, `dir` ou `Get-ChildItem`. Tout se passe dans le navigateur.
+[Code des EFM](https://github.com/alyoussfiamine-pixel/infra-lab/blob/main/index.html) · [Code des terminaux](https://github.com/alyoussfiamine-pixel/infra-lab/tree/main/terminaux)
 
-### Mes projets
+## Autres projets
 
-| Projet | Utilité | Accès |
-| :--- | :--- | :--- |
-| [**Infra Lab**](https://github.com/alyoussfiamine-pixel/infra-lab) | Réviser les réseaux et les systèmes, puis passer à la pratique. | [Réviser](https://alyoussfiamine-pixel.github.io/infra-lab/) |
-| [**BacZone**](https://github.com/alyoussfiamine-pixel/BAC-ZONE-) | Préparer le bac marocain en PC et SVT avec des cours et des quiz. | [Étudier](https://alyoussfiamine-pixel.github.io/BAC-ZONE-/) |
-| [**MarocHubOnline**](https://github.com/alyoussfiamine-pixel/MarocHubOnline) | Trouver des sites pour les études, l’emploi et les démarches au Maroc. | [Explorer](https://alyoussfiamine-pixel.github.io/MarocHubOnline/) |
-
-[**Tous mes liens**](https://alyoussfiamine-pixel.github.io/) · [Mes dépôts GitHub](https://github.com/alyoussfiamine-pixel?tab=repositories)
+- [**MarocHubOnline**](https://alyoussfiamine-pixel.github.io/MarocHubOnline/) — un annuaire en arabe pour les études, l’emploi et les démarches administratives au Maroc.
+- [**Ma page personnelle**](https://alyoussfiamine-pixel.github.io/) — mes liens et mes profils en ligne.
