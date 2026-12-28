@@ -1,16 +1,16 @@
 ![Amine Alyoussfi · Infrastructure digitale et Web](assets/banniere.png)
 
-Je crée des outils pour apprendre les réseaux et les systèmes en pratiquant. Mon projet **Infra Lab** réunit deux espaces, l’un pour [tester des commandes](https://alyoussfiamine-pixel.github.io/infra-lab-terminaux/), l’autre pour [réviser les examens](https://alyoussfiamine-pixel.github.io/infra-lab/).
+Je crée des outils pour apprendre les réseaux et les systèmes en pratiquant. Mon projet **Infra Lab** réunit deux espaces, l’un pour [tester des commandes](https://infra-lab-terminaux.amine-alyous-4011.chatgpt.site/), l’autre pour [réviser les examens](https://alyoussfiamine-pixel.github.io/infra-lab/).
 
 ## Projets
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://alyoussfiamine-pixel.github.io/infra-lab-terminaux/"><img src="https://raw.githubusercontent.com/alyoussfiamine-pixel/infra-lab-terminaux/main/assets/apercu.jpg" width="100%" alt="Infra Lab · Terminaux"></a>
-<h3><a href="https://alyoussfiamine-pixel.github.io/infra-lab-terminaux/">Infra Lab · Terminaux</a></h3>
+<a href="https://infra-lab-terminaux.amine-alyous-4011.chatgpt.site/"><img src="https://raw.githubusercontent.com/alyoussfiamine-pixel/alyoussfiamine-pixel/main/assets/terminaux.jpg" width="100%" alt="Infra Lab · Terminaux"></a>
+<h3><a href="https://infra-lab-terminaux.amine-alyous-4011.chatgpt.site/">Infra Lab · Terminaux</a></h3>
 <p>Teste Bash, CMD et PowerShell dans ton navigateur.</p>
-<a href="https://alyoussfiamine-pixel.github.io/infra-lab-terminaux/">Ouvrir le site ↗</a> · <a href="https://github.com/alyoussfiamine-pixel/infra-lab-terminaux">Code source</a>
+<a href="https://infra-lab-terminaux.amine-alyous-4011.chatgpt.site/">Ouvrir le site ↗</a> · Code privé
 </td>
 <td width="50%" valign="top">
 <a href="https://alyoussfiamine-pixel.github.io/infra-lab/"><img src="https://raw.githubusercontent.com/alyoussfiamine-pixel/infra-lab/main/assets/apercu.jpg" width="100%" alt="Infra Lab · EFM"></a>
@@ -45,7 +45,7 @@ Je crée des outils pour apprendre les réseaux et les systèmes en pratiquant. 
 
 | Projet | Commits |
 | --- | ---: |
-| [Infra Lab · Terminaux](https://github.com/alyoussfiamine-pixel/infra-lab-terminaux/commits/main/) | 3 |
+| Infra Lab · Terminaux (privé) | 3 |
 | [Infra Lab · EFM](https://github.com/alyoussfiamine-pixel/infra-lab/commits/main/) | 9 |
 | [MarocHubOnline](https://github.com/alyoussfiamine-pixel/MarocHubOnline/commits/main/) | 24 |
 | [Mes liens](https://github.com/alyoussfiamine-pixel/alyoussfiamine-pixel.github.io/commits/main/) | 8 |
