@@ -7,9 +7,9 @@ Je crée des outils pour réviser les réseaux et les systèmes, pratiquer les c
 | Projet | À faire dans le navigateur | Accès |
 | --- | --- | --- |
 | **Infra Lab · EFM** | Consulter les sujets d’examen et les fiches de révision des modules M103 et M104. | [Voir les EFM →](https://alyoussfiamine-pixel.github.io/infra-lab/) |
-| **Infra Lab · Terminaux** | Tester des commandes dans Linux ou dans les simulations CMD et PowerShell. | [Ouvrir un terminal →](https://alyoussfiamine-pixel.github.io/infra-lab/terminaux/) |
+| **Infra Lab · Terminaux** | Tester des commandes dans Linux ou dans les simulations CMD et PowerShell. | [Ouvrir un terminal →](https://alyoussfiamine-pixel.github.io/infra-lab-terminaux/) |
 
-[Code des EFM](https://github.com/alyoussfiamine-pixel/infra-lab/blob/main/index.html) · [Code des terminaux](https://github.com/alyoussfiamine-pixel/infra-lab/tree/main/terminaux)
+[Code des EFM](https://github.com/alyoussfiamine-pixel/infra-lab/blob/main/index.html) · [Code des terminaux](https://github.com/alyoussfiamine-pixel/infra-lab-terminaux)
 
 ## Autres projets
 
